@@ -10,5 +10,9 @@
   "dependencies": {
     "vite": "8.3.6"
   },
-  "devDependencies": {}
+  "devDependencies": {},
+  "type": "module",
+  "engines": {
+    "node": ">=20.19.0"
+  }
 }
