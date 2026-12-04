@@ -53,6 +53,4 @@ Netlify redeploys automatically after each push to `main`.
 
 This is a frontend-only learning project, not a production social network. Tweets and interaction state reset when the page refreshes. There is no authentication, backend, or database.
 
-## Built for practice
-
-I built ECHO as a hands-on exercise to strengthen my frontend JavaScript skills.
+## Built for practice/fun
